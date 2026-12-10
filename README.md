@@ -1,9 +1,9 @@
 ![](https://img.shields.io/badge/Signed-No-FF3333)
 ![](https://img.shields.io/badge/Game-TM-blue)
 
-# PluginTemplate
+# Pad Spoofer
 
-A template for writing plugins more easily.
+Tricks the game into thinking you're using a certain type of controller. Mainly used to change the displayed button hint icons in the menus.
 
 <!-- ![Signed](https://img.shields.io/badge/Signed-Yes-00AA00) -->
 <!-- ![Signed](https://img.shields.io/badge/Signed-School_Mode-CC1199) -->
